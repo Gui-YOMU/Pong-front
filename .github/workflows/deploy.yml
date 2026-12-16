@@ -1,0 +1,10 @@
+name: Après PR
+
+on: 
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  call-workflow:
+    uses: Gui-YOMU/pong-infra/.github/workflows/main.yaml
