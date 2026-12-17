@@ -7,4 +7,6 @@ on:
 
 jobs:
   call-workflow:
-    uses: Gui-YOMU/pong-infra/.github/workflows/main.yaml
+    uses: Gui-YOMU/pong-infra/.github/workflows/main.yml@main
+    secrets: 
+      token: ${{secrets.MON_SECRET}}
