@@ -14,4 +14,4 @@ jobs:
       GH_TOKEN: ${{secrets.MON_SECRET}}
     steps:
       - name: Appel du workflow
-        run: gh workflow run deploy.yml --repo Gui-YOMU/pong-infra
+        run: gh workflow run main.yml --repo Gui-YOMU/pong-infra
