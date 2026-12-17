@@ -23,4 +23,3 @@ jobs:
       - name: Résumé de la phase de test
         run: |
           echo "Tests terminés"
-          echo "${{secrets.MON_SECRET}}"
