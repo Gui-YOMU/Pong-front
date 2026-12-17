@@ -2,11 +2,13 @@ name: Après PR
 
 on: 
   pull_request:
+    types: closed
     branches:
       - main
 
 jobs:
   call-workflow:
+    if: github.event.pull_request.merged == true
     uses: Gui-YOMU/pong-infra/.github/workflows/main.yml@main
     secrets: 
       token: ${{secrets.MON_SECRET}}
