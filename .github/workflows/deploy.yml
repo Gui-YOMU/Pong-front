@@ -8,7 +8,10 @@ on:
 
 jobs:
   call-workflow:
+    runs-on: ubuntu-latest
     if: github.event.pull_request.merged == true
-    uses: Gui-YOMU/pong-infra/.github/workflows/main.yml@main
-    secrets: 
-      token: ${{secrets.MON_SECRET}}
+    env: 
+      TOKEN: ${{secrets.MON_SECRET}}
+    steps:
+      - name: Appel du workflow
+        run: gh workflow run deploy.yml --repo Gui-YOMU/pong-infra
