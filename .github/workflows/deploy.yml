@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     if: github.event.pull_request.merged == true
     env: 
-      TOKEN: ${{secrets.MON_SECRET}}
+      GH_TOKEN: ${{secrets.MON_SECRET}}
     steps:
       - name: Appel du workflow
         run: gh workflow run deploy.yml --repo Gui-YOMU/pong-infra
