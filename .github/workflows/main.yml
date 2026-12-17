@@ -20,3 +20,5 @@ jobs:
         with:
           name: resultats-test
           path: ./test-results/index.json
+      - name: Résumé de la phase de tests
+        run: echo "Tests terminés"
