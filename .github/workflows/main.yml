@@ -3,7 +3,7 @@ name: Exécution des tests
 on: 
   push:
     branches:
-      - td4
+      - develop
 
 jobs:
   tests:
@@ -20,3 +20,7 @@ jobs:
         with:
           name: resultats-test
           path: ./test-results/index.json
+      - name: Résumé de la phase de test
+        run: |
+          echo "Tests terminés"
+          echo "${{secrets.MON_SECRET}}"
