@@ -22,3 +22,6 @@ jobs:
           path: ./test-results/index.json
       - name: Résumé de la phase de tests
         run: echo "Tests terminés"
+      - name: Appel du workflow de création de PR
+        if: success()
+        run: gh workflow run create-pr.yml
